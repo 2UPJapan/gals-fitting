@@ -23,6 +23,12 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+/* never let the page get wider than the screen */
+html { overflow-x: clip; }
+/* grid/flex children may shrink below their content's natural width */
+.two > *, .story > *, .profile > *, .grid > *, .tiles > *, .values > *, .access > *, .form > *, .form .row > *, .contact-list li > div { min-width: 0; }
+.form input, .form select, .form textarea { width: 100%; max-width: 100%; min-width: 0; }
+.contact-list, .panel, details.faq, .news li p { overflow-wrap: anywhere; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
@@ -311,6 +317,12 @@ dialog.product .close {
 .timeline .ev { background: #fff; border-radius: 22px; padding: 16px 20px; box-shadow: var(--shadow); }
 .timeline .ev h3 { font-size: 18px; margin-bottom: 4px; color: var(--pink-deep); }
 .timeline .ev p { margin: 0; }
+.timeline li > * { min-width: 0; }
+@media (max-width: 560px) {
+  .timeline::before { left: 38px; }
+  .timeline li { grid-template-columns: 80px 1fr; gap: 12px; }
+  .timeline .yr { padding: 5px 10px; font-size: 14px; }
+}
 
 .values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .value { background: #fff; border-radius: var(--radius); padding: 28px; text-align: center; box-shadow: var(--shadow); border: 3px solid var(--bubble); }
@@ -322,7 +334,7 @@ dialog.product .close {
 /* ---------- Contact ---------- */
 .two { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
 @media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
-.panel { background: #fff; border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); border: 3px solid var(--bubble); }
+.panel { background: #fff; border-radius: var(--radius); padding: clamp(20px, 5vw, 32px); box-shadow: var(--shadow); border: 3px solid var(--bubble); }
 .panel h2 { font-size: 24px; color: var(--pink-deep); }
 .form { display: grid; gap: 18px; }
 .form label { display: grid; gap: 6px; font-weight: 800; }
