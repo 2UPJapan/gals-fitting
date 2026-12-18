@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Illustration of the GAL's Fitting storefront (placeholder)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9f1ff"/><stop offset="1" stop-color="#ffe1f0"/>
+    </linearGradient>
+    <pattern id="brick" width="40" height="22" patternUnits="userSpaceOnUse">
+      <rect width="40" height="22" fill="#f3e9ff"/>
+      <path d="M0 21.5 H40 M20 0 V11 M0 11 H40 M0 11 V22 M40 11 V22" stroke="#e2d2ff" stroke-width="2"/>
+    </pattern>
+    <clipPath id="win"><rect x="78" y="262" width="230" height="210" rx="18"/></clipPath>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <g fill="#fff" opacity=".9">
+    <ellipse cx="110" cy="70" rx="56" ry="20"/><ellipse cx="150" cy="58" rx="36" ry="22"/>
+    <ellipse cx="470" cy="95" rx="60" ry="18"/><ellipse cx="500" cy="82" rx="34" ry="20"/>
+  </g>
+  <!-- building -->
+  <rect x="40" y="110" width="520" height="420" rx="10" fill="url(#brick)" stroke="#5b2650" stroke-width="6"/>
+  <!-- sign -->
+  <rect x="120" y="128" width="360" height="74" rx="37" fill="#fff" stroke="#ff5fae" stroke-width="7"/>
+  <text x="318" y="178" text-anchor="middle" font-family="'Mochiy Pop One','M PLUS Rounded 1c',Arial Rounded MT Bold,sans-serif" font-size="38" font-weight="700" fill="#ff5fae">GAL's Fitting</text>
+  <g transform="translate(150 165)">
+    <g stroke="#5b2650" stroke-width="3">
+      <circle r="20" cy="-22" fill="#ff5fae"/><circle r="20" cx="21" cy="-7" fill="#ffa63d"/><circle r="20" cx="13" cy="18" fill="#ffe04a"/>
+      <circle r="20" cx="-13" cy="18" fill="#8fe3b0"/><circle r="20" cx="-21" cy="-7" fill="#3ccbf4"/>
+    </g>
+    <circle r="17" fill="#ffe96e" stroke="#5b2650" stroke-width="3"/>
+    <circle cx="-6" cy="-3" r="2.6" fill="#5b2650"/><circle cx="6" cy="-3" r="2.6" fill="#5b2650"/>
+    <path d="M-7 4 Q0 12 7 4" fill="#ff5fae" stroke="#5b2650" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <!-- awning -->
+  <path d="M60 222 H540 L556 262 H44 Z" fill="#ff5fae" stroke="#5b2650" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#fff">
+    <path d="M100 222 H140 L146 262 H94 Z"/><path d="M220 222 H260 L263 262 H217 Z"/>
+    <path d="M340 222 H380 L383 262 H337 Z"/><path d="M460 222 H500 L506 262 H454 Z"/>
+  </g>
+  <path d="M44 262 q26 26 52 0 q26 26 52 0 q26 26 52 0 q26 26 52 0 q26 26 52 0 q26 26 52 0 q26 26 52 0 q26 26 52 0 q26 26 48 0 Z" fill="#ff5fae" stroke="#5b2650" stroke-width="6" stroke-linejoin="round"/>
+  <!-- window -->
+  <rect x="78" y="262" width="230" height="210" rx="18" fill="#e7f9ff" stroke="#5b2650" stroke-width="6"/>
+  <g clip-path="url(#win)">
+    <path d="M78 262 L170 262 L90 472 L78 472 Z" fill="#fff" opacity=".6"/>
+    <line x1="100" y1="318" x2="290" y2="318" stroke="#5b2650" stroke-width="5"/>
+    <g stroke="#5b2650" stroke-width="4" stroke-linejoin="round">
+      <path d="M120 318 l-18 16 l8 10 l8 -6 v50 h40 v-50 l8 6 l8 -10 l-18 -16 q-18 12 -36 0z" fill="#ffa6d6"/>
+      <path d="M185 318 l-16 14 l6 70 h56 l6 -70 l-16 -14 q-18 12 -36 0z" fill="#b99bff"/>
+      <path d="M245 318 l-12 12 v70 h50 v-70 l-12 -12 q-13 10 -26 0z" fill="#ffe04a"/>
+    </g>
+    <path d="M196 438 c-14 -16 -38 -4 -24 16 l24 22 l24 -22 c14 -20 -10 -32 -24 -16z" fill="#c9f1ff" stroke="#ff5fae" stroke-width="5"/>
+  </g>
+  <!-- door -->
+  <rect x="350" y="290" width="150" height="240" rx="70" fill="#ff8ac6" stroke="#5b2650" stroke-width="6"/>
+  <rect x="368" y="308" width="114" height="222" rx="57" fill="none" stroke="#fff" stroke-width="4" opacity=".7"/>
+  <path d="M425 360 c-20 -24 -54 -6 -34 22 l34 32 l34 -32 c20 -28 -14 -46 -34 -22z" fill="#c9f1ff" stroke="#5b2650" stroke-width="5"/>
+  <circle cx="478" cy="430" r="8" fill="#ffe04a" stroke="#5b2650" stroke-width="4"/>
+  <rect x="380" y="452" width="90" height="30" rx="15" fill="#fff" stroke="#5b2650" stroke-width="3"/>
+  <text x="425" y="473" text-anchor="middle" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-size="17" font-weight="700" fill="#e8308f">OPEN ♡</text>
+  <!-- ground -->
+  <rect x="0" y="528" width="600" height="72" fill="#fff7fb"/>
+  <path d="M0 528 H600" stroke="#5b2650" stroke-width="6"/>
+  <g stroke="#5b2650" stroke-width="5" stroke-linejoin="round">
+    <path d="M300 500 h36 l-6 30 h-24z" fill="#ffa63d"/>
+    <circle cx="318" cy="486" r="20" fill="#8fe3b0"/><circle cx="306" cy="476" r="9" fill="#ff5fae"/><circle cx="328" cy="482" r="8" fill="#ffe04a"/>
+    <path d="M516 500 h36 l-6 30 h-24z" fill="#3ccbf4"/>
+    <circle cx="534" cy="486" r="20" fill="#8fe3b0"/><circle cx="526" cy="478" r="8" fill="#ffe04a"/><circle cx="542" cy="488" r="8" fill="#b99bff"/>
+  </g>
+  <g fill="#ffe04a" stroke="#5b2650" stroke-width="3" stroke-linejoin="round">
+    <path d="M560 30 l6 13 l14 2 l-10 10 l3 14 l-13 -7 l-13 7 l3 -14 l-10 -10 l14 -2z"/>
+    <path d="M30 140 l4 9 l10 1 l-7 7 l2 10 l-9 -5 l-9 5 l2 -10 l-7 -7 l10 -1z" transform="translate(-6 -40)"/>
+  </g>
+</svg>

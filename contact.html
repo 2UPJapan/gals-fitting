@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | GAL's Fitting</title>
+<meta name="description" content="GAL's Fitting (ギャルの試着室) — jewelry & apparel for every kind of gal. Minami-horie, Osaka, since 2016.">
+<meta name="theme-color" content="#ff5fae">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Mochiy+Pop+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var d=document.documentElement;try{var l=localStorage.getItem("gf-lang");d.lang=l||(/^ja/i.test(navigator.language)?"ja":"en");if(!sessionStorage.getItem("gf-intro"))d.classList.add("intro-pending")}catch(e){}})();</script>
+</head>
+<body data-page="contact" data-title-en="Contact | GAL's Fitting" data-title-ja="お問い合わせ | ギャルの試着室">
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1 class="title"><span class="en" data-i18n="contact.title"></span><span class="sub" data-i18n="contact.sub"></span></h1>
+      <p data-i18n="contact.intro"></p>
+    </div>
+  </section>
+  <section class="band" style="padding-top:36px">
+    <div class="wrap two">
+      <div class="panel reveal">
+        <h2 data-i18n="form.h"></h2>
+        <form class="form" id="contact-form" novalidate>
+          <div class="row">
+            <label><span><span data-i18n="form.name"></span> <span class="req">*</span></span>
+              <input name="name" required autocomplete="name" data-i18n-ph="form.ph.name"></label>
+            <label><span><span data-i18n="form.email"></span> <span class="req">*</span></span>
+              <input name="email" type="email" required autocomplete="email" data-i18n-ph="form.ph.email"></label>
+          </div>
+          <label><span data-i18n="form.topic"></span>
+            <select name="topic">
+              <option value="item" data-i18n="form.topic.item"></option>
+              <option value="hold" data-i18n="form.topic.hold"></option>
+              <option value="visit" data-i18n="form.topic.visit"></option>
+              <option value="other" data-i18n="form.topic.other"></option>
+            </select></label>
+          <label><span><span data-i18n="form.message"></span> <span class="req">*</span></span>
+            <textarea name="message" required data-i18n-ph="form.ph.message"></textarea></label>
+          <div><button class="btn" type="submit" data-i18n="form.send"></button></div>
+        </form>
+        <div class="thanks" id="thanks" hidden>
+          <span class="big">💌</span>
+          <h2 data-i18n="form.thanks.h"></h2>
+          <p data-i18n="form.thanks.p"></p>
+        </div>
+      </div>
+      <div>
+        <div class="panel reveal" style="margin-bottom:28px">
+          <h2 data-i18n="contact.direct"></h2>
+          <ul class="contact-list">
+            <li><span class="ic">📞</span><div><strong data-i18n="contact.phone"></strong><span data-i18n="store.phone"></span></div></li>
+            <li><span class="ic">💌</span><div><strong data-i18n="contact.mail"></strong><a href="mailto:hello@galsfitting.jp" data-i18n="store.email"></a></div></li>
+            <li><span class="ic">📸</span><div><strong data-i18n="contact.social"></strong><a href="#">@galsfitting</a></div></li>
+            <li><span class="ic">🏠</span><div><strong data-i18n="contact.store"></strong><span data-i18n="store.address"></span><br><span data-i18n="store.hours"></span></div></li>
+          </ul>
+        </div>
+        <h2 class="reveal" data-i18n="faq.h" style="color:var(--pink-deep)"></h2>
+        <details class="faq reveal"><summary data-i18n="faq.1.q"></summary><p data-i18n="faq.1.a"></p></details>
+        <details class="faq reveal"><summary data-i18n="faq.2.q"></summary><p data-i18n="faq.2.a"></p></details>
+        <details class="faq reveal"><summary data-i18n="faq.3.q"></summary><p data-i18n="faq.3.a"></p></details>
+        <details class="faq reveal"><summary data-i18n="faq.4.q"></summary><p data-i18n="faq.4.a"></p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/i18n.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
