@@ -13,7 +13,7 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
 
-  let lang = root.lang === "ja" ? "ja" : "en";
+  let lang = root.lang === "en" ? "en" : "ja";
   const t = (key) => (I18N[key] ? I18N[key][lang] : key);
   const L = (obj) => (obj ? obj[lang] || obj.en : "");
   const yen = (n) => "¥" + n.toLocaleString("ja-JP");
